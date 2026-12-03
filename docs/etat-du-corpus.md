@@ -1,18 +1,24 @@
 # État du corpus
 
-Dernière vérification : 25/11/2026. Le tableau de référence des sources reste [`sources/INDEX.md`](../sources/INDEX.md) (types, thèmes, usage dans la synthèse). Ce fichier donne la vue d'ensemble et l'audit des étapes.
+Dernière vérification : 03/12/2026. Le tableau de référence des sources reste [`sources/INDEX.md`](../sources/INDEX.md) (types, thèmes, usage dans la synthèse). Ce fichier donne la vue d'ensemble et l'audit des étapes.
 
 ## Sources classées
 
 | Dossier | Sources |
 |---|---|
 | 1 - Revues systematiques | Collis 2020 (mobilisation précoce, plaque palmaire) · Doumas 2021 (jeux sérieux après AVC) · Essery 2017 (prédicteurs de l'observance à domicile) · Jack 2010 (obstacles à l'observance en kinésithérapie) · Jones Zenko 2023 (plaisir pendant l'exercice) · Jordan 2010 (Cochrane, observance, douleur chronique) · Koutsiana 2020 (jeux sérieux, membre supérieur) · Page 2012 (Cochrane, canal carpien non opéré) · Peters 2016 (Cochrane, rééducation après chirurgie du canal carpien) · Peters 2021 (Cochrane, rééducation après réparation d'un tendon fléchisseur) · Zaheer Ahmed 2023 (glissements nerveux, canal carpien) |
-| 2 - Etudes cliniques | Liu 2022 (jeu piloté par EMG de surface) · Núñez-Cortés 2026 (double tâche après chirurgie du canal carpien) · Then 2020 (gamification, fracture du métacarpe) |
+| 2 - Etudes cliniques | Liu 2022 (jeu piloté par EMG de surface) · Kirwan 2002 (observance, perceptions des patients et des thérapeutes) · Núñez-Cortés 2026 (double tâche après chirurgie du canal carpien) · Then 2020 (gamification, fracture du métacarpe) |
 | 3 - Theses et modeles cliniques | Collis 2022 (thèse ; contient une revue, une étude qualitative et un essai croisé) · Groth 2004 (pyramide d'exercices, tendons fléchisseurs) |
 | 4 - Documents institutionnels | HAS 2013 (canal carpien) · INRS 2011 ED 957 (TMS du membre supérieur) |
-| 5 - Etudes techniques et jeux de donnees | Al-Timemy 2022 (myographie acoustique) · Baghernezhad 2025 (EMG contre IMU, prépublication) · Pradhan 2022 (jeu de données EMG GrabMyo) |
+| 5 - Etudes techniques et jeux de donnees | Al-Timemy 2022 (myographie acoustique) · Baghernezhad 2025 (EMG contre IMU, prépublication) · Cisnal 2022 (retour visuel EMG, exosquelette ; prépublication) · Gandolla 2016 (dispositif EMG de rééducation) · Lu 2014 (capteur d'avant-bras, 19 gestes) · Pradhan 2022 (jeu de données EMG GrabMyo) · Tidwell 2013 (EMG et capteurs de flexion) · Zhang 2011 (accéléromètre + EMG) · Zhou 2021 (EMG et cinématique, AVC) |
 
 Il n'y a plus de source à trier ni de doublon connu.
+
+**Historique du 03/12/2026 :**
+- Sept sources ajoutées : Kirwan 2002 (dossier 2) et Cisnal 2022, Gandolla 2016, Lu 2014, Tidwell 2013, Zhang 2011, Zhou 2021 (dossier 5). Aucune n'était déjà dans le dépôt. Trois copies de Kirwan 2002 ont été déposées (textes identiques) : une seule a été gardée.
+- Zhou 2021 (5 patients après AVC en plus de 10 sujets sains) et Gandolla 2016 (1 patient) sont rangées dans le dossier 5 car ce sont d'abord des études techniques de capteurs.
+- Cisnal 2022 est une prépublication ; la version publiée dans Sensors (2023) reste à récupérer.
+- Vérification de l'import (03/12/2026) : identité des 7 PDF et chiffres reportés dans `INDEX.md` contrôlés sur les textes, tous exacts. Deux corrections : Kirwan 2002 est aussi utile pour l'étape 1, car c'est la seule source sur les raisons de non-observance propres à la main (§2.4 de la synthèse) ; la règle de partage entre les dossiers 2 et 5 a été précisée dans `conventions.md` pour les études mixtes. Qualité à garder en tête : Tidwell 2013 est un acte de conférence sans effectif précisé, et Gandolla 2016 est publiée dans une revue peu sélective (WSEAS).
 
 **Historique du 25/11/2026 :**
 - Les dossiers temporaires `appreciation tâche pénible`, `Ludification d'exercices de renforcement` et `Capteurs Physios` ont été vidés et supprimés. Deux doublons ont été supprimés : une copie de la thèse Collis et une copie de Jones & Zenko.

@@ -2,7 +2,7 @@
 
 Le travail est découpé en étapes. Chaque étape donne lieu à une recherche de sources puis à une synthèse dans `syntheses/`.
 
-Dernière mise à jour : 25/11/2026.
+Dernière mise à jour : 03/12/2026.
 
 ## Étape 1 — Ancrage clinique
 
@@ -41,7 +41,7 @@ Dernière mise à jour : 25/11/2026.
 | Exercices pouce, doigts, poignet | Doigts : Groth 2004 (pyramide de 8 niveaux), Page 2012 (5 positions de glissement des tendons), Peters 2021 (programmes après réparation de tendon), Then 2020. Poignet et avant-bras : Collis 2022 (amplitude), Page 2012 et Zaheer & Ahmed 2023 (glissement du nerf médian), Núñez-Cortés 2026 (renforcement avec élastique) | Bonne pour la mobilité des doigts et du poignet. Faible pour le renforcement. **Aucune source sur le pouce** (piste : exercices dans la rhizarthrose ou l'arthrose de la main) |
 | Impact de l'appréciation sur la qualité de la rééducation | Collis 2022 (activités choisies), Jones & Zenko 2023 | Partielle |
 | Ressenti des exercices | Collis 2021 (qualitative, dans la thèse), Liu 2022 (questionnaire) | Faible |
-| Capteurs physiologiques en rééducation de la main | Liu 2022 seulement. Baghernezhad, Al-Timemy et Pradhan portent sur des sujets sains, hors rééducation | Faible |
+| Capteurs physiologiques en rééducation de la main | Liu 2022 (patients). Gandolla 2016 et Zhou 2021 (EMG, quelques patients après AVC). Baghernezhad, Al-Timemy, Pradhan, Zhang 2011, Lu 2014, Tidwell 2013 et Cisnal 2022 portent sur des sujets sains, hors rééducation | Faible : aucune étude sur des mains opérées ou blessées |
 
 ## Étape bonus (envisagée) — Valider un mouvement par capteurs
 
@@ -50,6 +50,8 @@ Question : comment vérifier qu'un mouvement est **bien exécuté** (conforme et
 **Constat actuel :** aucune source trouvée qui donne des **résultats** de validation d'un mouvement de rééducation de la main suivi par EMG ou accéléromètre. Le corpus contient seulement une mesure objective par **électrogoniométrie** à domicile (Collis et al., 2022, dans la thèse Collis), qui montre que la mesure est faisable, sans valider de critère « bon mouvement ».
 
 Sources ajoutées le 25/11/2026 (Baghernezhad 2025, Al-Timemy 2022, Pradhan 2022, Liu 2022) : elles montrent qu'on peut **reconnaître quel geste** est fait (environ 88–89 % chez des sujets sains) et **détecter une activation musculaire** même faible chez des patients. Aucune ne valide encore qu'un geste de rééducation est **bien exécuté** (amplitude, force, compensations) chez des patients. La question bonus reste donc ouverte.
+
+Sources ajoutées le 03/12/2026 (Zhang 2011, Lu 2014, Tidwell 2013, Gandolla 2016, Cisnal 2022, Zhou 2021) : elles confirment qu'on reconnaît bien des gestes chez des sujets sains (90 à 98 % en combinant accéléromètre et EMG). Zhou 2021 est la seule à atteindre un taux élevé **chez des patients** (96 % chez 5 patients après AVC, en combinant EMG et caméra). Mais toutes classent des gestes : aucune ne vérifie la qualité d'exécution d'un exercice. Le constat ne change pas.
 
 Pistes de recherche à explorer : reconnaissance d'activités par IMU au poignet, comparaison IMU vs goniométrie, EMG de surface de l'avant-bras pour la force de préhension, validation de capteurs dans les gants instrumentés.
 
