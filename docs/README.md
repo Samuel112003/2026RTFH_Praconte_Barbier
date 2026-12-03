@@ -7,6 +7,7 @@ Point d'entrée pour toute personne (ou instance Claude) qui reprend le travail.
 | [projet.md](projet.md) | Le sujet, la question de recherche et ses sous-questions |
 | [plan-de-recherche.md](plan-de-recherche.md) | Les étapes 1, 2, 3 et l'étape bonus (capteurs), avec leur état d'avancement |
 | [etat-du-corpus.md](etat-du-corpus.md) | Vue d'ensemble des sources par dossier, historique des tris, audit de l'étape 1, apport des nouvelles sources |
+| [rapport.md](rapport.md) | Exigences, critères d'évaluation et choix du rapport « État de l'art » (format LNCS, 6 pages, APA) |
 | [conventions.md](conventions.md) | Classement des sources, règles de rédaction, notes techniques |
 
 Autres fichiers de référence :
