@@ -38,7 +38,7 @@ Dernière mise à jour : 25/11/2026.
 | Point | Sources | Couverture |
 |---|---|---|
 | Ludification du renforcement et de la rééducation | Koutsiana 2020, Doumas 2021 (membre supérieur, AVC) ; Then 2020, Liu 2022 (main) | Correcte pour le membre supérieur, faible pour la main |
-| Exercices pouce, doigts, poignet | Groth 2004 (tendons), Collis 2022 (poignet) | Partielle, pas de source dédiée |
+| Exercices pouce, doigts, poignet | Doigts : Groth 2004 (pyramide de 8 niveaux), Page 2012 (5 positions de glissement des tendons), Peters 2021 (programmes après réparation de tendon), Then 2020. Poignet et avant-bras : Collis 2022 (amplitude), Page 2012 et Zaheer & Ahmed 2023 (glissement du nerf médian), Núñez-Cortés 2026 (renforcement avec élastique) | Bonne pour la mobilité des doigts et du poignet. Faible pour le renforcement. **Aucune source sur le pouce** (piste : exercices dans la rhizarthrose ou l'arthrose de la main) |
 | Impact de l'appréciation sur la qualité de la rééducation | Collis 2022 (activités choisies), Jones & Zenko 2023 | Partielle |
 | Ressenti des exercices | Collis 2021 (qualitative, dans la thèse), Liu 2022 (questionnaire) | Faible |
 | Capteurs physiologiques en rééducation de la main | Liu 2022 seulement. Baghernezhad, Al-Timemy et Pradhan portent sur des sujets sains, hors rééducation | Faible |
